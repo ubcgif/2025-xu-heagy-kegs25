@@ -1,7 +1,7 @@
 version: 1
 project:
   id: ubcgif-2025-xu-heagy-kegs25
-  title: Exploring why the implicit regularization effects provided by neural networks can be effective for geophysical inversions.
+  title: Exploring why the implicit regularization effects provided by neural networks can be effective for geophysical inversions
   description: Talk presented at Canadian Exploration Geophysical Society (KEGS) Symposium 2025
   authors:
     - name: Anran Xu
@@ -20,11 +20,11 @@ project:
     #   affiliation: ubc
     #   email: doug@eos.ubc.ca
     #   orcid: 0000-0002-4327-2124
-  # banner: banner.png
+  banner: banner.png
   thumbnail: thumbnail.png
   # subject: Electromagnetics
   venue:
-    title: KEGS Symposium 
+    title: KEGS Symposium
     url: https://www.kegsonline.org/event-6021849
   # license: CC-BY-4.0
   # open_access: true
