@@ -41,13 +41,11 @@ project:
   #   - Numerical modelling
   #   - Electrical properties
   #   - Magnetic properties
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: pdf
       url: Xu_Heagy_KEGS.pdf
-      static: true
     - title: slides
       url: KEGS_2025_Presentation_Xu_Heagy.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
